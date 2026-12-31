@@ -1,0 +1,80 @@
+name: Build and Upload Android APK to Release
+
+on:
+  release:
+    types: [published]
+  push:
+    branches: [main]
+    paths:
+      - 'pubspec.lock'
+      - '.github/workflows/release.yml'
+  workflow_dispatch: # Allows manual cache warm-up on main from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Java
+        uses: actions/setup-java@v5
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+          cache: 'gradle'
+
+      - name: Clean pre-installed NDKs to keep cache small
+        run: |
+          sudo chown -R $USER:$USER /usr/local/lib/android/sdk/ndk /usr/local/lib/android/sdk/cmake
+          rm -rf /usr/local/lib/android/sdk/ndk/*
+
+      - name: Cache Flutter SDK, Pub packages, NDK, and CMake
+        id: flutter-cache
+        uses: actions/cache@v5
+        with:
+          path: |
+            ~/.pub-cache
+            ~/flutter
+            /usr/local/lib/android/sdk/ndk
+            /usr/local/lib/android/sdk/cmake
+          key: flutter-android-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}
+          restore-keys: |
+            flutter-android-${{ runner.os }}-
+
+      - name: Set up Flutter
+        if: steps.flutter-cache.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ ! -d "$HOME/flutter" ]; then
+            gh repo clone flutter/flutter "$HOME/flutter" -- --depth 1 -b stable
+          fi
+
+      - name: Add Flutter to PATH
+        run: echo "$HOME/flutter/bin" >> $GITHUB_PATH
+
+      - name: Decode keystore
+        run: echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 --decode > android/app/upload-keystore.jks
+
+      - name: Build signed release APK
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          STORE_FILE: upload-keystore.jks
+        run: |
+          flutter pub get --enforce-lockfile
+          flutter build apk --release --split-per-abi
+
+      - name: Rename and upload APK to Release
+        if: github.event_name == 'release' # Only uploads when triggered by a published Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          mv build/app/outputs/flutter-apk/app-arm64-v8a-release.apk "kelp-${TAG}-arm64.apk"
+          gh release upload "$TAG" "kelp-${TAG}-arm64.apk" --clobber

@@ -1,0 +1,259 @@
+#EXTM3U
+#EXTLOGO:https://static-cdn.sr.se/images/132/4a5e66b7-c935-415d-a524-c060ea227de2.jpg?preset=api-default-square
+#EXTINF:-1,Sveriges Radio P1
+https://live1.sr.se/p1-aac-320?latency=high
+#EXTLOGO:https://static-cdn.sr.se/images/163/684f7bac-3e2e-4a7a-969e-6892b70069d6.jpg?preset=api-default-square
+#EXTINF:-1,Sveriges Radio P2
+https://live1.sr.se/p2-flac?latency=high
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/VRT_Klara_2020.svg/330px-VRT_Klara_2020.svg.png
+#EXTINF:-1,Klara
+https://icecast.vrtcdn.be/klara-high.mp3
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/VRT_Klara_2020.svg/330px-VRT_Klara_2020.svg.png
+#EXTINF:-1,Klara Continuo
+https://icecast.vrtcdn.be/klaracontinuo-high.mp3
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/BBC_World_Service_2022_%28Boxed%29.svg/250px-BBC_World_Service_2022_%28Boxed%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail
+#EXTINF:-1,BBC - BBC World Service
+http://stream.live.vc.bbcmedia.co.uk/bbc_world_service
+#EXTLOGO:https://cdn.khz.se/images/350x350/63808dd23f61e6193a9007a927189e13.png
+#EXTINF:-1,Bandit Rock
+https://fm02-ice.stream.khz.se/fm02_mp3
+#EXTLOGO:https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/451.jpg?ver=1589297387
+#EXTINF:-1,Mix Megapol
+https://live-bauerse-fm.sharp-stream.com/mixmegapol_instream_se_aacp
+#EXTLOGO:https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/453.png?ver=1589297476
+#EXTINF:-1,106.7 Rockklassiker
+http://edge-bauerse-01-gos2.sharp-stream.com/rockklassiker_instream_se_mp3?ua=WEB&
+#EXTLOGO:https://cdn-radio.dpgmedia.net/2/83/80/23/51/WILLY-WEBSITE-220x220_195b6b24e3.png
+#EXTINF:-1,Willy
+https://streams.radio.dpgmedia.cloud/redirect/willy_be/aac
+#EXTLOGO:https://cdn-radio.dpgmedia.net/6/5b/9e/ea/105/WILLY-CLASS-X-220_299609e7d7.png
+#EXTINF:-1,Willy Class X
+https://streams.radio.dpgmedia.cloud/redirect/willy_be_class_x/aac
+#EXTLOGO:https://static-cdn.sr.se/images/164/1adb95c9-cc4e-452f-b1ed-0602b3e15c46.jpg?preset=api-default-square
+#EXTINF:-1,Sveriges Radio P3
+https://live1.sr.se/p3-aac-320?latency=high
+#EXTLOGO:https://static-cdn.sr.se/images/207/838a4fc7-2265-4d69-b840-3adc591ebac2.jpg?preset=api-default-square
+#EXTINF:-1,Sveriges Radio P4 Malmöhus
+https://live1.sr.se/p4malm-aac-320?latency=high
+#EXTLOGO:https://static-cdn.sr.se/images/4951/ee4c11b6-b958-400e-8c18-e770a7871ce7.jpg?preset=api-default-square
+#EXTINF:-1,Sveriges Radio P4 Plus
+https://live1.sr.se/p4plus-aac-320?latency=high
+#EXTLOGO:https://static-cdn.sr.se/images/166/36d8e8d4-68bc-4de9-b69c-63e2faa43eee.jpg?preset=api-default-square
+#EXTINF:-1,Sveriges Radio P6
+https://live1.sr.se/p6-aac-320?latency=high
+#EXTLOGO:https://static-cdn.sr.se/images/4540/688b8291-4a77-489a-8223-0d496cbd0ff5.jpg?preset=api-default-square
+#EXTINF:-1,Sveriges Radio Ekot direkt
+https://live1.sr.se/ekotdirekt-aac-320?latency=high
+#EXTLOGO:https://static-cdn.sr.se/images/2576/d9fe5551-8556-4e18-9d56-2607c6461b12.jpg?preset=api-default-square
+#EXTINF:-1,Sveriges Radio P3 Din gata
+https://live1.sr.se/dingata-aac-320?latency=high
+#EXTLOGO:https://static-cdn.sr.se/images/224/d069fd81-53e8-499c-afd3-6d58fe567e51.jpg?preset=api-default-square
+#EXTINF:-1,Sveriges Radio Sameradion
+https://live1.sr.se/sameradion-aac-320?latency=high
+#EXTLOGO:https://static-cdn.sr.se/images/226/adbad6dc-0609-4bd8-845a-6dec501eec11.jpg?preset=api-default-square
+#EXTINF:-1,SR Finska
+https://live1.sr.se/finska-aac-320?latency=high
+#EXTLOGO:https://static-cdn.sr.se/images/2755/d5262aab-2ce9-4fcf-b152-81d403050580.jpg?preset=api-default-square
+#EXTINF:-1,Radioapans knattekanal
+https://live1.sr.se/knattekanalen-aac-320?latency=high
+#EXTLOGO:https://cdn.khz.se/images/350x350/6838f03aad77e44a90bab74f4e1147b5.png
+#EXTINF:-1,Bandit Alternative
+https://wr05-ice.stream.khz.se/wr05_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/7b209b9e4cb15399730e27e4c89e5a64.png
+#EXTINF:-1,Bandit Ballads
+https://wr21-ice.stream.khz.se/wr21_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/85bf8983a201084392c9d6ebb7c375ac.png
+#EXTINF:-1,Bandit Classic Rock
+https://wr11-ice.stream.khz.se/wr11_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/7771baf3e29afd2585f74c4ed4fca193.png
+#EXTINF:-1,Bandit Metal
+https://wr03-ice.stream.khz.se/wr03_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/ff7f6cb7444e4b7a63e2029c6737aa87.png
+#EXTINF:-1,Disco 54
+https://wr15-ice.stream.khz.se/wr15_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/86ef497d578a1ebf3d3ec8ee9451b00f.png
+#EXTINF:-1,Electro Lounge
+https://wr16-ice.stream.khz.se/wr16_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/a70c1024cd53244ef1d912961ca37be4.png
+#EXTINF:-1,Gamla Favoriter
+https://wr09-ice.stream.khz.se/wr09_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/812eeb1a013d752fdbb5a8c831eadd38.png
+#EXTINF:-1,Go Country
+https://wr14-ice.stream.khz.se/wr14_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/5aca244064a983ccca20407d9366bf0a.png
+#EXTINF:-1,HitMix 90's
+https://wr19-ice.stream.khz.se/wr19_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/13c03bf6aeba66cb163fc361a88ec7a0.png
+#EXTINF:-1,Julkanalen
+https://fm05-ice.stream.khz.se/fm05_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/7ca5720ab542dedbd57ea4808e6a57ea.png
+#EXTINF:-1,Lugna Favoriter
+https://fm03-ice.stream.khz.se/fm03_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/d39cc76287ecc85edc6b6b9ea4d5acc5.png
+#EXTINF:-1,Power Club
+https://wr06-ice.stream.khz.se/wr06_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/dfaa53b2993d44f1317417e5c1fb37c8.png
+#EXTINF:-1,Power Hit Radio
+https://fm04-ice.stream.khz.se/fm04_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/99847a84e9c1fc5aade7df0d4ed51ab0.png
+#EXTINF:-1,Power Street
+https://wr07-ice.stream.khz.se/wr07_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/0d67f62d1e08b88f3c785d7e33c17ad4.png
+#EXTINF:-1,RETRO FM
+https://fm21-ice.stream.khz.se/fm21_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/774650afd86a24ebe73a667c05564ff0.png
+#EXTINF:-1,RIX FM Fresh
+https://wr04-ice.stream.khz.se/wr04_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/c4b8642fb86f50849ac5ca144afdc365.png
+#EXTINF:-1,RIX FM
+https://fm01-ice.stream.khz.se/fm01_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/a9e8deadb1f0aca4638d6dc0aa90eb86.png
+#EXTINF:-1,ROCK FM
+https://fm22-ice.stream.khz.se/fm22_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/1e3b9254970618094abdb4182af7d0ca.png
+#EXTINF:-1,Radio Rainbow
+https://wr20-ice.stream.khz.se/wr20_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/8071993db76d818fcb49ce750b8aa135.png
+#EXTINF:-1,SONIC
+https://wr10-ice.stream.khz.se/wr10_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/ad3190a097e1a73a10c725b883c47daa.png
+#EXTINF:-1,STAR FM Playlist
+https://wr02-ice.stream.khz.se/wr02_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/8214ee23a8acdead87837f9672b1e257.png
+#EXTINF:-1,Soul Classics
+https://wr08-ice.stream.khz.se/wr08_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/eee1a8e395c9185170aadc801d066f46.png
+#EXTINF:-1,Svenska Favoriter
+https://fm06-ice.stream.khz.se/fm06_mp3
+#EXTLOGO:https://cdn.khz.se/images/350x350/d656588d164b89ab973a61847ed9ad17.png
+#EXTINF:-1,TOPP 40
+https://fm23-ice.stream.khz.se/fm23_mp3
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/VRT_Radio_1_logo_2002.svg/330px-VRT_Radio_1_logo_2002.svg.png
+#EXTINF:-1,Radio 1
+https://icecast.vrtcdn.be/radio1-high.mp3
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/VRT_Radio_1_logo_2002.svg/330px-VRT_Radio_1_logo_2002.svg.png
+#EXTINF:-1,Radio 1 Classics
+https://icecast.vrtcdn.be/radio1_classics-high.mp3
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/VRT_Radio_2_logo.svg/330px-VRT_Radio_2_logo.svg.png
+#EXTINF:-1,Radio 2 Vlaams-Brabant
+https://icecast.vrtcdn.be/ra2vlb-high.mp3
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/VRT_Radio_2_logo.svg/330px-VRT_Radio_2_logo.svg.png
+#EXTINF:-1,Radio 2 Relax
+https://icecast.vrtcdn.be/radio2_relax-high.mp3
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/MNM_logo_-_SECONDARY_GROEN_GEEL.png/330px-MNM_logo_-_SECONDARY_GROEN_GEEL.png
+#EXTINF:-1,MNM
+https://icecast.vrtcdn.be/mnm-high.mp3
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/MNM_logo_-_SECONDARY_GROEN_GEEL.png/330px-MNM_logo_-_SECONDARY_GROEN_GEEL.png
+#EXTINF:-1,MNM Hits
+https://icecast.vrtcdn.be/mnm_hits-high.mp3
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/VRT_Studio_Brussel_logo.png/330px-VRT_Studio_Brussel_logo.png
+#EXTINF:-1,Studio Brussel
+https://icecast.vrtcdn.be/stubru-high.mp3
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/VRT_Studio_Brussel_logo.png/330px-VRT_Studio_Brussel_logo.png
+#EXTINF:-1,Studio Brussel Bruut
+https://icecast.vrtcdn.be/stubru_bruut-high.mp3
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Logo_VRT_NWS.png/330px-Logo_VRT_NWS.png
+#EXTINF:-1,VRT NWS
+https://icecast.vrtcdn.be/vrtnws-high.mp3
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/VRT_Ketnet_logo.svg/330px-VRT_Ketnet_logo.svg.png
+#EXTINF:-1,Ketnetradio
+https://icecast.vrtcdn.be/ketnetradio-high.mp3
+#EXTLOGO:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/VRT_logo_2021.svg/330px-VRT_logo_2021.svg.png
+#EXTINF:-1,Radio Bene
+https://icecast.vrtcdn.be/radiobene-high.mp3
+#EXTLOGO:http://www.bitfellas.org/favicon.ico
+#EXTINF:-1,BitJam
+http://marmalade.scenesat.com:8086/bitjam.ogg
+#EXTLOGO:https://static.mytuner.mobi/media/tvos_radios/632/mix-music-radio-sweden.a2221343.png
+#EXTINF:-1,Mix Music Radio
+https://s4.radio.co/s32835e59d/listen
+#EXTLOGO:https://kuasark.com/files/stations-logos/aordreamer.png
+#EXTINF:-1,AORDreamer
+http://178.33.33.176:8060/stream1
+#EXTLOGO:https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3XtlHKZ87HFDkR7GRfUSbqYdGFQWY0FWCSQ&s
+#EXTINF:-1,The Best of ERICADE.radio
+http://legacy.ericade.net:8000/stream/2/
+#EXTLOGO:https://static.mytuner.mobi/media/tvos_radios/plkrwj4p65y2.png
+#EXTINF:-1,Borås Närradio 92.5
+http://lyssna.fnf.nu:8080/radioboras.mp3
+#EXTLOGO:https://cdn-profiles.tunein.com/s305388/images/logoq.png
+#EXTINF:-1,BozRadio
+http://ais-edge08-live365-dal02.cdnstream.com/a80252
+#EXTLOGO:http://bpmmalmo.se/wp-content/uploads/2019/01/bpmmalmologo2019.png
+#EXTINF:-1,BPM Malmö
+http://n10.radiojar.com/bbhah441b6quv?rj-ttl=5&rj-tok=AAABfdrLiuYA6DIRbt-bKM5iKA
+#EXTLOGO:http://www.countryrocksradio.com/images/CRR_web.png
+#EXTINF:-1,Country Rocks Radio
+http://stream.dbmedia.se/crr96
+#EXTLOGO:http://www.countryrocksradio.com/images/CRR_web.png
+#EXTINF:-1,Country Rocks Radio
+http://stream.dbmedia.se/crrMP3
+#EXTLOGO:http://dansbandskanalen.se/wp-content/uploads/2016/10/cropped-dbkikon-270x270.png
+#EXTINF:-1,Dansbandskanalen
+http://stream.dbmedia.se/dbk96
+#EXTLOGO:https://eurohitzradio.se/wp-content/uploads/2021/03/cropped-eurohitzradio.png
+#EXTINF:-1,Eurohitz Radio
+https://s3.radio.co/s84392295f/listen
+#EXTLOGO:https://cdn-profiles.tunein.com/s8965/images/logod.png
+#EXTINF:-1,Gold 102.4
+http://gold24.xnk.nu:8080/listen.pls
+#EXTLOGO:http://static.radio.se/images/broadcasts/29/e4/32298/c300.png
+#EXTINF:-1,Guldkanalen Malmö/Lund
+http://stream.dbmedia.se/gk96
+#EXTLOGO:http://cdn-radiotime-logos.tunein.com/s200721q.png
+#EXTINF:-1,HITCITY 94.5
+http://89.160.63.63/hitcity392kbps
+#EXTLOGO:http://www.litefm.se/apple-touch-icon.png
+#EXTINF:-1,Lite FM 101.1
+http://streaming.943.se/lite.mp3
+#EXTLOGO:https://cdn.onlineradiobox.com/img/l/4/49344.v4.png
+#EXTINF:-1,Radio Boden 98.2
+http://radio.bodensradio.se:8000/stream.ogg
+#EXTLOGO:https://www.northernmetalradio.com/wp-content/uploads/2020/12/nmr-logo.jpg
+#EXTINF:-1,Northern Metal Radio
+https://s3.free-shoutcast.com/stream/18578
+#EXTLOGO:https://piraterock.se/wp-content/uploads/2018/05/cropped-PR-Logo-32x32.png
+#EXTINF:-1,Pirate Rock 95.4
+http://stream.piraterock.se:8101/webradio
+#EXTLOGO:https://thumbnailer.mixcloud.com/unsafe/300x300/profile/5/d/0/1/aa1b-e4e6-48e8-9128-75506e38dd92.jpg
+#EXTINF:-1,Polushon
+http://whsh4u-clients.com:9389/stream
+#EXTLOGO:http://poporock.com/wp-content/uploads/2017/08/poporock-favicon-150x150.png
+#EXTINF:-1,Pop & Rock
+http://62.101.46.15:8000/poporock
+#EXTLOGO:https://www.radio.net/300/radio88partille.png?version=16703d2d0542f859c0a58267376ca88f
+#EXTINF:-1,Radio 88 Partille
+http://62.209.164.60:8000/mp128.mp3
+#EXTLOGO:https://radio.bubb.la/wp-content/uploads/2018/10/Martin-och-Nicholas.png
+#EXTINF:-1,Radio Bubb La
+http://live.radio.bubb.la/stream.mp3
+#EXTLOGO:http://www.radiofryksdalen.se/favicon.ico
+#EXTINF:-1,Radio Fryksdalen
+http://webradio.radiofryksdalen.se:8000/RF_Live
+#EXTLOGO:http://radiolaholm.nu/wp-content/uploads/2020/11/rllogcover.jpg
+#EXTINF:-1,Radio Laholm
+http://stream.zeno.fm/tf8vczzxrg0uv?rj-ttl=5&rj-tok=AAABfd5dA9oASXKFZJYoKat9aA
+#EXTLOGO:http://www.radiosandviken.se/favicon.ico
+#EXTINF:-1,Radio Sandviken 89.9
+http://rssand.se:4027/listen.pls
+#EXTLOGO:http://www.radiosotenas.se/favicon1.png
+#EXTINF:-1,Radio Sotenäs
+http://sc1.radiosotenas.se/
+#EXTLOGO:https://static.wixstatic.com/media/26a367_ae2b66daf1994beb94ea2da8bc1bd21b%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/26a367_ae2b66daf1994beb94ea2da8bc1bd21b%7Emv2.png
+#EXTINF:-1,Retreat Radio
+http://retreatradio.out.airtime.pro:8000/retreatradio_b
+#EXTLOGO:https://cdn.radioplay.se/img/7b5d3644518084b2a7bd628018907224.jpg
+#EXTINF:-1,Retro FM Skåne
+https://live-bauerse-fm.sharp-stream.com/retrofm_aacp?ua=WEB&aw_0_1st.playerid=SBS_RP_WEB&aw_0_1st.skey=1575715192&companionAds=true&listenerId=@@GUID@@
+#EXTLOGO:http://scenesat.com/quadsputnik.png
+#EXTINF:-1,SceneSat Radio
+http://oscar.scenesat.com:8000/scenesatmax
+#EXTLOGO:https://www.slayradio.org/favicon.ico
+#EXTINF:-1,SLAY Radio
+http://relay3.slayradio.org:8300/
+#EXTLOGO:https://www.radioguide.fm/uploads/images/radiostation/20181209%20-%2011-AkkA-radio-kleinst.jpg
+#EXTINF:-1,Svensk Folkmusik
+http://mediaserv38.live-streams.nl:8107/stream
+#EXTLOGO:https://cdn.radioplay.se/img/original/2c0cc1430a808454d99915f72c2fbb34.jpg
+#EXTINF:-1,Svensk Pop
+http://edge-bauerse-02-thn.sharp-stream.com/svenskpop_se_mp3?
