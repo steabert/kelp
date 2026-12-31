@@ -1,0 +1,42 @@
+/// A radio station parsed from an .m3u8 (extended M3U) playlist.
+class RadioStation {
+  const RadioStation({required this.name, required this.url, this.logoUrl});
+
+  final String name;
+  final String url;
+  final String? logoUrl;
+}
+
+/// Parses extended M3U content: each station is an `#EXTINF:-1,<name>` line,
+/// optionally preceded by `#EXTLOGO:<url>`, followed by a bare URL line.
+/// Other directives and the `#EXTM3U` header are ignored. Entries whose URL
+/// ends in `.pls` are skipped (MPD cannot stream playlist files directly).
+List<RadioStation> parseM3u8(String content) {
+  final stations = <RadioStation>[];
+  String? pendingLogo;
+  String? pendingName;
+  for (final rawLine in content.split('\n')) {
+    final line = rawLine.trim();
+    if (line.isEmpty) continue;
+    if (line.startsWith('#EXTLOGO:')) {
+      pendingLogo = line.substring('#EXTLOGO:'.length).trim();
+    } else if (line.startsWith('#EXTINF:')) {
+      final comma = line.indexOf(',');
+      pendingName = comma >= 0 ? line.substring(comma + 1).trim() : '';
+    } else if (line.startsWith('#')) {
+      // header or other directive
+    } else {
+      final url = line;
+      if (!url.endsWith('.pls') &&
+          pendingName != null &&
+          pendingName.isNotEmpty) {
+        stations.add(
+          RadioStation(name: pendingName, url: url, logoUrl: pendingLogo),
+        );
+      }
+      pendingLogo = null;
+      pendingName = null;
+    }
+  }
+  return stations;
+}
